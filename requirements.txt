@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+yfinance
+fredapi
+anthropic
+python-dotenv
+pandas
